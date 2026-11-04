@@ -5,6 +5,9 @@
 </div>
 
 ---
+[![Modrinth Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0a7%2Fmodrinthdownloads%2Frefs%2Fheads%2Fmain%2Fmodrinth-downloads.json&logoColor=white&label=Modrinth%20%2F%20a0a7&labelColor=2ebf31&color=262b30)](https://modrinth.com/user/a0ax) 
+[![CurseForge Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0a7%2Fmodrinthdownloads%2Fheads%2Fmain%2Fcurseforge-downloads.json&logo=curseforge&logoColor=white&label=Curseforge%20%2F%20a0a7&labelColor=e76232&color=262b30)](https://www.curseforge.com/members/a0ax/)
+
 
 
 [![npm](https://img.shields.io/badge/npm%20%2F%20a0ax-%23CB3837.svg?style=default&logo=npm&logoColor=white)](https://www.npmjs.com/~a0ax) 
@@ -16,7 +19,4 @@
 
 [![Google Chrome Store](https://img.shields.io/badge/Chrome%20Web%20Store%20%2F%20a0a7-%23fbfbfb.svg?style=default&logo=google-chrome)](https://chromewebstore.google.com/search/a0ax)
 [![Firefox Extensions Store](https://img.shields.io/badge/Firefox%20Extensions%20Store%20%2F%20a0a7-51267e?logo=firefox&logoColor=white&link=https%3A%2F%2Faddons.mozilla.org%2Fen-US%2Ffirefox%2Fuser%2F18438447%2F)](https://addons.mozilla.org/en-US/firefox/user/18438447/)
-
-[![Modrinth Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0a7%2Fmodrinthdownloads%2Frefs%2Fheads%2Fmain%2Fmodrinth-downloads.json&logoColor=white&label=Modrinth%20%2F%20a0a7&labelColor=2ebf31&color=262b30)](https://modrinth.com/user/a0ax) 
-[![CurseForge Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0a7%2Fmodrinthdownloads%2Fheads%2Fmain%2Fcurseforge-downloads.json&logo=curseforge&logoColor=white&label=Curseforge%20%2F%20a0a7&labelColor=e76232&color=262b30)](https://www.curseforge.com/members/a0ax/)
 
