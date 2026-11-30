@@ -1,11 +1,3 @@
-<div>
-  <img src="https://badges.strrl.dev/years/a0ax">
-  <img src="https://badges.strrl.dev/commits/all/a0ax">
-  <img src="https://img.shields.io/badge/dynamic/json?&label=All%20Stars&style=flat&color=bright-green&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/a0ax">
-</div>
-
----
-
 [![CurseForge Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0ax%2Fmodrinthdownloads%2Fheads%2Fmain%2Fcurseforge-downloads.json&logo=curseforge&logoColor=white&label=Curseforge%20%2F%20a0ax&labelColor=e76232&color=262b30)](https://www.curseforge.com/members/a0ax/)
 [![Modrinth Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0ax%2Fmodrinthdownloads%2Frefs%2Fheads%2Fmain%2Fmodrinth-downloads.json&logoColor=white&label=Modrinth%20%2F%20a0ax&labelColor=2ebf31&color=262b30)](https://modrinth.com/user/a0ax) 
 
@@ -21,3 +13,10 @@
 [![Google Chrome Store](https://img.shields.io/badge/Chrome%20Web%20Store%20%2F%20a0a7-%23fbfbfb.svg?style=default&logo=google-chrome)](https://chromewebstore.google.com/detail/mlmjinkmpgijhikmapdegjgbnchbcfbh?utm_source=item-share-cb)
 [![Firefox Extensions Store](https://img.shields.io/badge/Firefox%20Extensions%20Store%20%2F%20a0a7-51267e?logo=firefox&logoColor=white&link=https%3A%2F%2Faddons.mozilla.org%2Fen-US%2Ffirefox%2Fuser%2F18438447%2F)](https://addons.mozilla.org/en-US/firefox/user/18438447/)
 
+---
+
+<div>
+  <img src="https://badges.strrl.dev/years/a0ax">
+  <img src="https://badges.strrl.dev/commits/all/a0ax">
+  <img src="https://img.shields.io/badge/dynamic/json?&label=All%20Stars&style=flat&color=bright-green&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/a0ax">
+</div>
