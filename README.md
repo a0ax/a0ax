@@ -6,8 +6,8 @@
 
 ---
 
-[![CurseForge Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0a7%2Fmodrinthdownloads%2Fheads%2Fmain%2Fcurseforge-downloads.json&logo=curseforge&logoColor=white&label=Curseforge%20%2F%20a0a7&labelColor=e76232&color=262b30)](https://www.curseforge.com/members/a0ax/)
-[![Modrinth Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0a7%2Fmodrinthdownloads%2Frefs%2Fheads%2Fmain%2Fmodrinth-downloads.json&logoColor=white&label=Modrinth%20%2F%20a0a7&labelColor=2ebf31&color=262b30)](https://modrinth.com/user/a0ax) 
+[![CurseForge Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0ax%2Fmodrinthdownloads%2Fheads%2Fmain%2Fcurseforge-downloads.json&logo=curseforge&logoColor=white&label=Curseforge%20%2F%20a0ax&labelColor=e76232&color=262b30)](https://www.curseforge.com/members/a0ax/)
+[![Modrinth Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fa0ax%2Fmodrinthdownloads%2Frefs%2Fheads%2Fmain%2Fmodrinth-downloads.json&logoColor=white&label=Modrinth%20%2F%20a0ax&labelColor=2ebf31&color=262b30)](https://modrinth.com/user/a0ax) 
 
 
 
